@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Relationship Map</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 把你现在 index.html 里那一大段 div 全部粘到这里 -->
+   <div class="network-shell">
+  <div class="cosmos-backdrop">
+    <div class="starfield starfield-a"></div>
+    <div class="starfield starfield-b"></div>
+    <div class="nebula nebula-a"></div>
+    <div class="nebula nebula-b"></div>
+    <div id="dustLayer" class="dust-layer"></div>
+  </div>
+
+  <div id="networkViewport" class="network-viewport">
+    <div id="networkScene" class="network-scene">
+      <svg id="edgeLayer" class="edge-layer"></svg>
+      <div id="nodeLayer" class="node-layer"></div>
+    </div>
+  </div>
+
+  <aside id="focusPanel" class="focus-panel">
+    <div class="panel-glow"></div>
+    <div class="focus-main">
+      <div id="panelPortraitWrap" class="focus-portrait-wrap">
+        <div id="panelPortrait" class="focus-portrait"></div>
+      </div>
+
+      <div class="focus-copy">
+        <div id="panelTag" class="panel-tag">PRIMARY NODE</div>
+        <div id="panelName" class="panel-name">姓名·英文名</div>
+        <div id="panelMeta" class="panel-meta">年龄｜生日｜身高</div>
+        <div id="panelIdentity" class="panel-identity">身份</div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="screen-vignette"></div>
+  <div class="corner-hint">DRAG EMPTY SPACE · CLICK NODE TO FOCUS · CLICK EMPTY SPACE TO RESET</div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
